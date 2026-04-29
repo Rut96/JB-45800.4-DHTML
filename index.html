@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Library</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="app.js"></script>
+</head>
+<body onload="loadBooks()">
+    
+    <nav id="menu"></nav>
+
+    <form id="bookForm" onsubmit="addBook(event)">
+        <input type="text" id="title" placeholder="Title..." >
+        <input type="text" id="author" placeholder="Author...">
+        <input type="number" id="price" placeholder="Price...">
+        <select id="genre">
+            <option value="" disabled selected>Select Genre...</option>
+            <option value="fiction">Fiction</option>
+            <option value="non-fiction">Non-Fiction</option>
+            <option value="mystery">Mystery</option>
+            <option value="fantasy">Fantasy</option>
+            <option value="science-fiction">Science Fiction</option>
+            <option value="biography">Biography</option>
+            <option value="history">History</option>
+            <option value="romance">Romance</option>
+            <option value="thriller">Thriller</option>
+        </select>
+        <input type="text" id="imgUrl" placeholder="Image URL...">
+        <button>Add Book</button>
+    </form>
+
+    <div id="booksContainer"></div>    
+
+    <div id="booksTable"></div>   
+    
+    <div id="genreDisplay"></div>
+
+
+    
+</body>
+</html>
